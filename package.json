@@ -1,0 +1,15 @@
+{
+  "name": "msa-template-service",
+  "version": "1.0.0",
+  "description": "Tiny service to fill docx placeholders using docxtemplater",
+  "main": "msa-template-service.js",
+  "scripts": {
+    "start": "node msa-template-service.js"
+  },
+  "dependencies": {
+    "docxtemplater": "^3.29.0",
+    "express": "^4.18.2",
+    "multer": "^1.4.5-lts.1",
+    "pizzip": "^3.1.6"
+  }
+}
